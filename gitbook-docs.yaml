@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: movrit
+  structure:
+    - type: space
+      key: space-movrit
+      title: 모브릿
+      path: movrit
+      default: true
+      content:
+        directory: ./
+        language: ko
