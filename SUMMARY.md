@@ -16,4 +16,4 @@
 * [운영자 문의 답변이 404일 때](inquiry.md)
 * [검증 기록과 재현 방법](qa.md)
 * [개발 환경과 배포 전 확인](verification.md)
-* [문서 기준과 변경 이력](history.md)
+* [캠페인 운영 기능의 변화](history.md)
