@@ -2,7 +2,7 @@
 
 서버 컨트롤러에서 찾은 HTTP 매핑 선언 304개를 첫 경로별로 묶었습니다. 기본 경로와 메서드 경로를 정적으로 조합한 목록입니다. 실행 가능 여부와 요청 필드는 담당 컨트롤러와 요청 객체에서 확인하세요.
 
-## admin · 56개
+## admin (56개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -63,7 +63,7 @@
 | PUT | `/api/admin/campaigns/{campaignId}/eligibility-requirement` | AdminCampaignController |
 | PUT | `/api/admin/notices/{id}` | NoticeController |
 
-## auth · 14개
+## auth (14개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -82,7 +82,7 @@
 | POST | `/api/auth/password/reset` | PasswordResetController |
 | POST | `/api/auth/refresh` | AuthController |
 
-## brands · 7개
+## brands (7개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -94,13 +94,13 @@
 | POST | `/api/brands` | BrandController |
 | PUT | `/api/brands/{brandId}` | BrandController |
 
-## campaign-applications · 1개
+## campaign-applications (1개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
 | GET | `/api/campaign-applications/{applicationId}/visit-snapshot` | CampaignVisitEvidenceController |
 
-## campaign-contents · 9개
+## campaign-contents (9개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -114,7 +114,7 @@
 | POST | `/api/campaign-contents/applications/{applicationId}` | CampaignContentController |
 | PUT | `/api/campaign-contents/{submissionId}/metrics` | ContentMetricController |
 
-## campaign-image-assets · 3개
+## campaign-image-assets (3개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -122,7 +122,7 @@
 | GET | `/api/campaign-image-assets/{assetId}/preview` | CampaignMediaController |
 | POST | `/api/campaign-image-assets` | CampaignMediaController |
 
-## campaigns · 60개
+## campaigns (60개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -187,13 +187,13 @@
 | PUT | `/api/campaigns/{campaignId}/purchase-review` | PurchaseReviewController |
 | PUT | `/api/campaigns/{campaignId}/shipping` | CampaignShippingController |
 
-## cancel-requests · 1개
+## cancel-requests (1개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
 | GET | `/api/cancel-requests/{requestId}/evidence` | ParticipationChangeController |
 
-## chats · 11개
+## chats (11개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -209,7 +209,7 @@
 | POST | `/api/chats/{roomId}/messages` | ChatController |
 | POST | `/api/chats/{roomId}/typing` | ChatController |
 
-## collaborations · 24개
+## collaborations (24개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -238,7 +238,7 @@
 | POST | `/api/collaborations/referrals/{code}/click` | CollaborationController |
 | PUT | `/api/collaborations/campaigns/{campaignId}/contact` | CampaignManagementController |
 
-## community · 7개
+## community (7개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -250,7 +250,7 @@
 | POST | `/api/community/posts` | CommunityController |
 | PUT | `/api/community/posts/{postId}` | CommunityController |
 
-## creators · 5개
+## creators (5개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -260,7 +260,7 @@
 | POST | `/api/creators` | CreatorController |
 | PUT | `/api/creators/me` | CreatorController |
 
-## email-verifications · 3개
+## email-verifications (3개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -268,7 +268,7 @@
 | POST | `/api/email-verifications/confirm` | EmailVerificationController |
 | POST | `/api/email-verifications/requests` | EmailVerificationController |
 
-## inquiries · 5개
+## inquiries (5개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -278,7 +278,7 @@
 | PATCH | `/api/inquiries/{inquiryId}/close` | InquiryController |
 | POST | `/api/inquiries` | InquiryController |
 
-## members · 22개
+## members (22개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -305,14 +305,14 @@
 | PUT | `/api/members/me/favorite-campaigns/{campaignId}` | CampaignFavoriteController |
 | PUT | `/api/members/me` | MemberController |
 
-## notices · 2개
+## notices (2개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
 | GET | `/api/notices/{id}` | NoticeController |
 | GET | `/api/notices` | NoticeController |
 
-## notifications · 4개
+## notifications (4개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -321,7 +321,7 @@
 | PATCH | `/api/notifications/read-all` | NotificationController |
 | PATCH | `/api/notifications/{notificationId}/read` | NotificationController |
 
-## orders · 6개
+## orders (6개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -332,7 +332,7 @@
 | POST | `/api/orders` | OrderController |
 | PUT | `/api/orders/{id}/receiver` | OrderController |
 
-## payments · 5개
+## payments (5개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -342,7 +342,7 @@
 | PATCH | `/api/payments/{paymentId}/refund` | PaymentController |
 | POST | `/api/payments` | PaymentController |
 
-## phone-verifications · 3개
+## phone-verifications (3개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -350,7 +350,7 @@
 | POST | `/api/phone-verifications/confirm` | PhoneVerificationController |
 | POST | `/api/phone-verifications/requests` | PhoneVerificationController |
 
-## preorders · 15개
+## preorders (15개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -370,7 +370,7 @@
 | POST | `/api/preorders` | PreorderController |
 | PUT | `/api/preorders/{id}` | PreorderController |
 
-## products · 12개
+## products (12개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -387,13 +387,13 @@
 | PUT | `/api/products/variants/{variantId}` | ProductController |
 | PUT | `/api/products/{id}` | ProductController |
 
-## reports · 1개
+## reports (1개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
 | POST | `/api/reports` | ReportController |
 
-## sellers · 4개
+## sellers (4개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -402,7 +402,7 @@
 | GET | `/api/sellers/me` | SellerProfileController |
 | POST | `/api/sellers/apply` | SellerProfileController |
 
-## settlements · 6개
+## settlements (6개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -413,7 +413,7 @@
 | PATCH | `/api/settlements/{settlementId}/pay` | SettlementController |
 | POST | `/api/settlements` | SettlementController |
 
-## shipments · 6개
+## shipments (6개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -424,7 +424,7 @@
 | PATCH | `/api/shipments/{shippingId}/ship` | ShippingController |
 | POST | `/api/shipments/orders/{orderId}` | ShippingController |
 
-## users · 11개
+## users (11개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -440,7 +440,7 @@
 | POST | `/api/users/me/channel-profile/naver-blog-visitors` | UserChannelProfileController |
 | PUT | `/api/users/me/channel-profile` | UserChannelProfileController |
 
-## visits · 1개
+## visits (1개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
